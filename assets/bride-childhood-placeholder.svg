@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Childhood portrait placeholder for the bride</title>
+  <desc id="desc">A gentle Regency-inspired illustration of a little girl, framed by cream blossoms and soft sage leaves.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f7f3e9"/>
+      <stop offset="1" stop-color="#e9e2d2"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7d6c5"/>
+      <stop offset="1" stop-color="#77836b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="900" fill="url(#paper)"/>
+  <rect x="28" y="28" width="664" height="844" rx="10" fill="none" stroke="#b09b6b" stroke-width="3"/>
+  <rect x="45" y="45" width="630" height="810" rx="6" fill="none" stroke="#b09b6b" stroke-opacity=".42" stroke-width="1.5"/>
+  <circle cx="360" cy="365" r="244" fill="#eee7d8" opacity=".82"/>
+  <g fill="none" stroke="#8b7852" stroke-width="4" opacity=".68" stroke-linecap="round">
+    <path d="M93 287q37-60 79-11m-79 11q47-8 65 41m-65-41q-14 40 27 56"/>
+    <path d="M627 287q-37-60-79-11m79 11q-47-8-65 41m65-41q14 40-27 56"/>
+  </g>
+  <g fill="#c4aab0" opacity=".9">
+    <circle cx="93" cy="286" r="7"/><circle cx="627" cy="286" r="7"/>
+    <circle cx="162" cy="192" r="8"/><circle cx="179" cy="180" r="7"/><circle cx="176" cy="202" r="7"/>
+    <circle cx="559" cy="191" r="8"/><circle cx="542" cy="179" r="7"/><circle cx="545" cy="202" r="7"/>
+  </g>
+  <g fill="#b09b6b" opacity=".8">
+    <circle cx="170" cy="191" r="4"/><circle cx="551" cy="190" r="4"/>
+    <path d="m360 129 8 17 19 2-14 12 5 19-18-10-17 10 5-19-15-12 19-2z"/>
+  </g>
+  <path d="M205 770q10-194 155-203 145 9 155 203Z" fill="url(#dress)"/>
+  <path d="M286 598q74 54 148 0l-29-31h-90z" fill="#f5ecdf"/>
+  <path d="M303 632q57 33 114 0l-9 138H312z" fill="#d9d8c8" opacity=".92"/>
+  <path d="M313 669q47 25 94 0" fill="none" stroke="#b09b6b" stroke-width="4"/>
+  <circle cx="360" cy="423" r="123" fill="#f1d0b9"/>
+  <path d="M239 437q-28-145 97-176 118-10 148 124-32-7-52-46-69 37-154 10-13 49-39 88Z" fill="#3f3839"/>
+  <path d="M245 383q-10-97 44-139 42-32 92-5-65 8-82 75-19 36-54 69Z" fill="#3f3839"/>
+  <path d="M252 392q-49 99-8 187 23 49 78 57-51-39-31-87l18-56z" fill="#41383a"/>
+  <path d="M469 394q49 98 7 184-22 49-78 58 52-39 32-87l-18-56z" fill="#41383a"/>
+  <path d="M297 438q17-10 33 0m61 0q17-10 33 0" fill="none" stroke="#493b36" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="316" cy="454" r="5" fill="#39443a"/><circle cx="404" cy="454" r="5" fill="#39443a"/>
+  <path d="M357 465q-4 18 6 21" fill="none" stroke="#c18d73" stroke-width="4" stroke-linecap="round"/>
+  <path d="M328 511q32 28 64 0" fill="none" stroke="#a45f68" stroke-width="5" stroke-linecap="round"/>
+  <path d="M355 299q7-26 27-28 20 2 25 21-23-7-52 7Z" fill="#9a6271"/>
+  <circle cx="382" cy="291" r="7" fill="#d7b978"/>
+  <path d="M84 806q60-42 120 0m312 0q60-42 120 0" fill="none" stroke="#b09b6b" stroke-opacity=".65" stroke-width="2"/>
+</svg>
